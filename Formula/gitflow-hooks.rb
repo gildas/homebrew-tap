@@ -1,9 +1,9 @@
 class GitflowHooks < Formula
   desc "Git flow hooks for versions, pull requests, formatting and linting"
   homepage "https://github.com/gildas/gitflow-hooks"
-  url "https://github.com/gildas/gitflow-hooks/archive/refs/tags/v1.6.0.zip"
-  version "1.6.0"
-  sha256 "d0e56e4d6d744937b56245c7ad1af7ccfce002d80b65d45f80a0d9e1323b03e5"
+  url "https://github.com/gildas/gitflow-hooks/archive/refs/tags/v1.7.0.zip"
+  version "1.7.0"
+  sha256 "c5ac8bd3889ce0d5829d4acdac3311ee117d087c9bcc6318c30c66f3bcc735de"
   license "MIT"
 
   depends_on "rust" => :build
