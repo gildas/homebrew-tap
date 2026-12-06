@@ -1,9 +1,9 @@
 class BitbucketCli < Formula
   desc "Bitbucket command-line tool"
   homepage "https://github.com/gildas/bitbucket-cli"
-  url "https://github.com/gildas/bitbucket-cli/archive/refs/tags/v0.18.7.zip"
-  version "0.18.7"
-  sha256 "95ded662ded36640afe3f53941019e1dea7f8af98e44df04087764abcce15424"
+  url "https://github.com/gildas/bitbucket-cli/archive/refs/tags/v0.19.0.zip"
+  version "0.19.0"
+  sha256 "d672dbc4631ea39e5e01f4700f721350b621aee98da0408461996f134871e677"
   license "MIT"
 
   depends_on "go" => :build
